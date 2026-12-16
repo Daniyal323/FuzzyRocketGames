@@ -1,6 +1,6 @@
 # Fuzzy Rocket Games
 
-Static site for fuzzyrocketgames.com, served by GitHub Pages.
+Static site for fuzzyrocketgames.com, served from the VPS (/var/www/fuzzyrocketgames.com behind Caddy).
 
 Pages:
 
