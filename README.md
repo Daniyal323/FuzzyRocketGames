@@ -9,4 +9,4 @@ Pages:
 - `terms-of-service.html`
 
 Shared styles live in `assets/site.css`. Full-size logo files are in `brand/`.
-Contact: fuzzyrocketgames@gmail.com
+Contact: xfinitydiscountgames@gmail.com
