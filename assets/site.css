@@ -94,11 +94,19 @@ a { color: inherit; }
   white-space: nowrap;
 }
 
+.brand picture { display: block; flex: none; }
+
 .brand img {
-  width: 44px;
-  height: 44px;
-  border-radius: 14px;
-  box-shadow: 0 0 0 3px var(--flame);
+  width: 50px;
+  height: 50px;
+  filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.35));
+  transition: transform 200ms ease;
+}
+
+.brand:hover img { transform: rotate(-8deg) scale(1.06); }
+
+@media (prefers-reduced-motion: reduce) {
+  .brand:hover img { transform: none; }
 }
 
 .brand b { color: var(--sun); font-weight: 400; }
@@ -172,8 +180,14 @@ a { color: inherit; }
   align-items: center;
 }
 
-.hero__logo {
+.hero__art {
+  display: block;
   width: min(640px, 100%);
+  margin: 0 auto;
+}
+
+.hero__logo {
+  width: 100%;
   height: auto;
   animation: hover-float 4.5s ease-in-out infinite;
   filter: drop-shadow(0 18px 30px rgba(0, 0, 0, 0.35));
